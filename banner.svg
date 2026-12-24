@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#050510"/><stop offset=".55" stop-color="#0a0a2e"/><stop offset="1" stop-color="#12002b"/>
+<animate attributeName="x1" values="0;0.4;0" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="txt" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#00f5ff"/><stop offset=".5" stop-color="#7c4dff"/><stop offset="1" stop-color="#ff2ea6"/>
+<animate attributeName="x2" values="1;1.6;1" dur="5s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#00f5ff" stop-opacity=".85"/><stop offset="1" stop-color="#00f5ff" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#00f5ff" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="320" fill="url(#bg)"/><rect width="1200" height="320" fill="url(#grid)"/>
+<circle cx="1030" cy="160" r="150" fill="url(#glow)"><animate attributeName="r" values="125;165;125" dur="4s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#00f5ff">
+<circle cx="1030" cy="160" r="62" stroke-width="2" stroke-dasharray="10 8"><animateTransform attributeName="transform" type="rotate" from="0 1030 160" to="360 1030 160" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="1030" cy="160" r="88" stroke="#7c4dff" stroke-width="2" stroke-dasharray="26 14"><animateTransform attributeName="transform" type="rotate" from="360 1030 160" to="0 1030 160" dur="22s" repeatCount="indefinite"/></circle>
+<circle cx="1030" cy="160" r="38" stroke="#ff2ea6" stroke-width="2"><animate attributeName="r" values="34;43;34" dur="3s" repeatCount="indefinite"/></circle>
+</g>
+<circle cx="1030" cy="160" r="11" fill="#00f5ff"><animate attributeName="r" values="8;14;8" dur="2s" repeatCount="indefinite"/></circle>
+<g fill="#00f5ff"><circle cx="120" cy="55" r="3"><animate attributeName="opacity" values="0;1;0" dur="3s" repeatCount="indefinite"/></circle><circle cx="760" cy="45" r="2.5"><animate attributeName="opacity" values="1;0;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="860" cy="275" r="3"><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="300" cy="280" r="2.5"><animate attributeName="opacity" values="1;0;1" dur="3.4s" repeatCount="indefinite"/></circle></g>
+<text x="70" y="128" font-family="Verdana,Arial,sans-serif" font-size="76" font-weight="900" letter-spacing="6" fill="url(#txt)">SULEMAN</text>
+<text x="74" y="178" font-family="Verdana,Arial,sans-serif" font-size="25" letter-spacing="4" fill="#cfd8ff">CYBERSECURITY • AI • PYTHON</text>
+<text x="74" y="220" font-family="Courier New,monospace" font-size="19" fill="#7df9ff">&gt; building SILENT — my own AI voice assistant_</text>
+<rect x="70" y="248" width="560" height="3" fill="url(#txt)"><animate attributeName="width" values="120;560;120" dur="6s" repeatCount="indefinite"/></rect>
+<rect x="0" y="0" width="90" height="320" fill="#00f5ff" opacity=".06"><animate attributeName="x" values="-100;1210" dur="7s" repeatCount="indefinite"/></rect>
+</svg>
