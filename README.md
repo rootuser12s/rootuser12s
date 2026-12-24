@@ -103,10 +103,6 @@ and a holographic avatar interface with lip-sync.
 
 <img src="https://streak-stats.demolab.com?user=rootuser12s&theme=highcontrast&hide_border=true&background=000000&ring=FF003C&fire=FF003C&currStreakLabel=00FF41" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rootuser12s&theme=merko&hide_border=true&area=true&bg_color=000000&color=00FF41&line=FF003C&point=FFFFFF&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-
 </div>
 
 ## 🏆 Trophies
