@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" width="100%" alt="Suleman" />
 
-<img src="./avatar-hacker.svg" width="210" alt="Suleman" />
+<img src="./duo.svg" width="100%" alt="Suleman and SILENT, his AI voice assistant" />
 
 ### Cybersecurity learner. Builder of SILENT.
 
@@ -104,6 +104,8 @@ Currently at learning level — building through real projects and practice.
 <div align="center">
 
 Open to learning opportunities and collaboration in cybersecurity and AI.
+
+Daily progress, honestly logged: [Learning Log](./LEARNING.md)
 
 [infosec.suleman@gmail.com](mailto:infosec.suleman@gmail.com) · [LinkedIn](https://www.linkedin.com/in/suleman-suleman-34423a416) · [SILENT](https://github.com/rootuser12s/SILENT-Voice-Assistant)
 
