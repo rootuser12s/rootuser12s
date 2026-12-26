@@ -12,3 +12,12 @@ and building SILENT. One honest entry a day, no filler.
   GitHub strips JavaScript, so all motion has to live in the SVG itself.
 - Next: keep the daily streak with small real updates — study notes,
   SILENT improvements, and profile refinements.
+
+## 2026-12-26
+
+- Set up two-factor authentication on my GitHub account: passkeys as
+  the preferred method, plus SMS and GitHub Mobile as backups.
+- Learned why recovery codes matter — they are the last way back in
+  if the phone is lost, so they need to be stored safely offline.
+- Security lesson at my level: a strong password alone is not
+  enough; a second factor stops most account takeovers.
