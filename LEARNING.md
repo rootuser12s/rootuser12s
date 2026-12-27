@@ -21,3 +21,13 @@ and building SILENT. One honest entry a day, no filler.
   if the phone is lost, so they need to be stored safely offline.
 - Security lesson at my level: a strong password alone is not
   enough; a second factor stops most account takeovers.
+
+## 2026-12-27
+
+- Checked whether a new local AI model could run on my PC
+  (i5, 16 GB RAM, no GPU) for SILENT.
+- Learned that model size alone is not enough — local models
+  mainly need GPU memory (VRAM), and a model needing a
+  24-32 GB gaming GPU will not run well on my setup.
+- Lesson: always check hardware requirements before trusting
+  a "free local AI" claim; for now, a cloud API fits SILENT better.
