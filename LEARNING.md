@@ -31,3 +31,14 @@ and building SILENT. One honest entry a day, no filler.
   24-32 GB gaming GPU will not run well on my setup.
 - Lesson: always check hardware requirements before trusting
   a "free local AI" claim; for now, a cloud API fits SILENT better.
+
+## 2026-12-28
+
+- Hit a phone-verification prompt while signing in to a tool I use
+  for content work, and had to confirm the sign-in on my own phone.
+- Learned to check every approval prompt before tapping yes: it
+  should be a sign-in I started myself, on a device and location
+  I recognise.
+- Security lesson at my level: attackers send fake prompts hoping
+  you approve without reading — an unknown prompt means deny it
+  and change the password, not tap through.
