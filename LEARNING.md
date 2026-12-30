@@ -42,3 +42,26 @@ and building SILENT. One honest entry a day, no filler.
 - Security lesson at my level: attackers send fake prompts hoping
   you approve without reading — an unknown prompt means deny it
   and change the password, not tap through.
+
+## 2026-12-29
+
+- Checked a claim that wrapping a coding tool's CLI as a local
+  OpenAI-compatible API makes it "unlimited" for SILENT.
+- Learned the wrapper changes the interface, not the limits: the
+  account quota and rate limits still apply, and routing around
+  them can risk the main account itself.
+- Lesson at my level: for a project I depend on, a legitimate
+  free API key with known limits beats an "unlimited" shortcut
+  that could get the account banned.
+
+## 2026-12-30
+
+- Reviewed the third-party apps connected to my Google account
+  after security emails showed several tools had been granted
+  access to my profile, Drive and Gmail data.
+- Learned that "Sign in with Google" can quietly give an app
+  ongoing access, not just a one-time login — each connected
+  app should be checked and removed if I no longer use it.
+- Security lesson at my level: least privilege applies to my
+  own accounts too; an app should only get the access it
+  actually needs, for only as long as I use it.
