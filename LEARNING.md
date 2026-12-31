@@ -65,3 +65,13 @@ and building SILENT. One honest entry a day, no filler.
 - Security lesson at my level: least privilege applies to my
   own accounts too; an app should only get the access it
   actually needs, for only as long as I use it.
+
+## 2026-12-31
+
+- Studied the difference between hashing and encryption, two
+  ideas that are easy to mix up at my level.
+- Encryption is reversible with the right key, so it protects
+  data I need to read again; hashing is one-way, so a password
+  hash can be checked without ever storing the real password.
+- Security lesson: if a site can email me my old password, it
+  was not storing it hashed — that is a warning sign.
