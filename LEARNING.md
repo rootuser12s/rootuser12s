@@ -75,3 +75,14 @@ and building SILENT. One honest entry a day, no filler.
   hash can be checked without ever storing the real password.
 - Security lesson: if a site can email me my old password, it
   was not storing it hashed — that is a warning sign.
+
+## 2027-01-01
+
+- Kept hitting expired sign-in sessions today while trying to
+  use a tool I was already signed in to, and had to sign in again.
+- Learned that staying signed in depends on a session token or
+  cookie with an expiry time — when it expires or is revoked,
+  the site asks for a fresh login even on the same device.
+- Security lesson at my level: short sessions limit how long a
+  stolen session stays useful, and session cookies should never
+  be shared, because whoever holds one can act as that login.
